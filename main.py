@@ -44,13 +44,9 @@ def fullscreen_on_of(screen, fullscreen, mooniter_size, fullscreen_check):
         
 
     
-def car(X, Y, angle):
+def car(X, Y):
     car_img = pygame.image.load("assets/car/placeholder_car.png")
-
-    rotate = pygame.transform.rotate(car_img, angle)
-
-    screen.blit(rotate, (X, Y))
-    pygame.display.flip()
+    screen.blit(car_img, (X, Y))
 
 
 
@@ -70,7 +66,7 @@ while run:
     
     
     
-    car(X, Y, angle)
+    car(X, Y)
 
     if keys[pygame.K_w]:
         X += 0.5
